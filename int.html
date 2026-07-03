@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basics of HTML</title>
+
+    <script type="text/javascript">
+        function printvalue() {
+            var name = document.form.name.value;
+            alert("Welcome " + name);
+        }
+    </script>
+</head>
+
+<body>
+    <form name="form">
+        Enter name:
+        <input type="text" name="name">
+        <input type="button" onclick="printvalue()" value="Print Name">
+    </form>
+</body>
+</html>
